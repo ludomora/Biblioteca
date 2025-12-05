@@ -1,0 +1,9 @@
+{
+    "livros": {
+        "1": {
+            "titulo": "A Hora da Estrela",
+            "autor": "Clarice Lispector"
+        }
+    },
+    "proximo_id": 2
+}
